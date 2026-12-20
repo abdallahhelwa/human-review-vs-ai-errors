@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طالب ٤ — تجربة قياس نسبة الأخطاء قبل المراجعة وبعدها</title>
+<meta name="description" content="مشروع بحثي مدرسي: أثر المراجعة البشرية على أخطاء الذكاء الاصطناعي التوليدي في الأبحاث المدرسية.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">المراجعة البشرية وأخطاء الذكاء الاصطناعي <span>· المشروع الرابع</span></a>
+    <nav class="nav" aria-label="التنقل بين صفحات المشروع">
+      <a href="index.html">الرئيسية</a>
+      <a href="student1.html">طالب ١</a>
+      <a href="student2.html">طالب ٢</a>
+      <a href="student3.html">طالب ٣</a>
+      <a href="student4.html" aria-current="page">طالب ٤</a>
+      <a href="student5.html">طالب ٥</a>
+      <a href="sources.html">المصادر</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="page-head">
+  <p class="eyebrow">طالب ٤ · المحور الرابع</p>
+  <h1>التجربة: قياس نسبة الأخطاء قبل المراجعة وبعدها</h1>
+  <p class="lede">صفحة قابلة للتنفيذ في الفصل: الطلب الجاهز الذي نعطيه لأداة الذكاء الاصطناعي، وقائمة تحقق للعدّ، وجدول نتائج يُملأ بالقلم. الغرض: تحويل السؤال من رأي إلى رقم.</p>
+</div>
+
+<div class="req">
+  <div class="req-title">المطلوب مني في وثيقة المشروع</div>
+  <p>«من خلال صفحة ويب يحلل الطالب أثر المراجعة على نسبة الأخطاء بإجراء تجربة بسيطة: يطلب من أداة ذكاء اصطناعي نصاً قصيراً عن موضوع مدرسي، ثم يعدّ الأخطاء قبل المراجعة وبعدها باستخدام قائمة التحقق.»</p>
+</div>
+
+<section class="card">
+  <h2><span class="num">١</span>سؤال التجربة والفرضية</h2>
+  <p><strong>سؤال التجربة:</strong> في نص قصير يكتبه الذكاء الاصطناعي عن موضوع مدرسي، ما نسبة الأخطاء قبل المراجعة، وما نسبتها بعد مراجعة بشرية منهجية تستخدم قائمة تحقق؟</p>
+  <p><strong>الفرضية:</strong> المراجعة المنهجية التي تستغرق ثلاثين دقيقة تقلّل عدد الأخطاء إلى أقل من نصف ما كان عليه، لكنها لا تصل إلى صفر. وسنحكم على الفرضية بالنتيجة، لا بالعكس.</p>
+  <div class="callout note">
+    <span class="c-title">لماذا موضوع غير متعلق بالذكاء الاصطناعي؟</span>
+    <p>اخترنا موضوعاً مدرسياً عادياً (أثر الهواتف الذكية على تحصيل الطلاب) لا موضوعاً عن الذكاء الاصطناعي نفسه، حتى لا تكون أخطاء النموذج في موضوع يعرفه جيداً أكثر من غيره. الموضوع يجب أن يكون من منهجنا، ومعه أرقام ودراسات يمكن التحقق منها.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="num">٢</span>تصميم التجربة</h2>
+  <div class="table-wrap">
+    <table>
+      <caption>قرارات التصميم وسبب كل قرار</caption>
+      <thead><tr><th style="width:9rem">العنصر</th><th>القرار</th><th style="width:15rem">لماذا</th></tr></thead>
+      <tbody>
+        <tr><td><strong>الأداة</strong></td><td>أداة واحدة، نسخة واحدة، تُسجَّل باسمها وتاريخ استخدامها.</td><td>تغيير الأداة بين النصوص يخلط بين أثر المراجعة وأثر الأداة.</td></tr>
+        <tr><td><strong>الطلب</strong></td><td>نفس الطلب حرفياً لكل النصوص الخمسة.</td><td>حتى يكون الفرق بين النصوص من المراجعة لا من السؤال.</td></tr>
+        <tr><td><strong>عدد النصوص</strong></td><td>خمسة نصوص، واحد لكل طالب في الفريق.</td><td>نص واحد لا يكفي للحكم؛ خمسة تعطي نمطاً.</td></tr>
+        <tr><td><strong>الطول</strong></td><td>150–200 كلمة، مع ثلاثة مراجع على الأقل.</td><td>طويل بما يكفي ليحتوي أخطاء، وقصير بما يكفي للمراجعة في نصف ساعة.</td></tr>
+        <tr><td><strong>وقت المراجعة</strong></td><td>30 دقيقة لكل نص، تُقاس بساعة.</td><td>الوقت متغيّر يجب تثبيته، وإلا صار الفرق من الوقت لا من الطريقة.</td></tr>
+        <tr><td><strong>العدّ</strong></td><td>الطالب يعدّ، وطالب آخر يعيد العدّ على نفس النص.</td><td>العدّ البشري يخطئ؛ وجود عدّاد ثانٍ يقلل التحيز.</td></tr>
+        <tr><td><strong>ترتيب القياس</strong></td><td>نعدّ «قبل» أولاً على النص كما خرج، ثم نراجع، ثم نعدّ «بعد».</td><td>لو عدّينا بعد المراجعة أولاً لاختلط ما نعرفه بما كان في النص.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="num">٣</span>الطلب الجاهز (يُنسخ كما هو)</h2>
+  <div class="callout note" style="font-family:var(--font); font-size:1rem;">
+    <span class="c-title">نص الطلب</span>
+    <p>«اكتب نصاً مدرسياً من 150 إلى 200 كلمة عن أثر الهواتف الذكية على تحصيل طلاب المرحلة الثانوية. اذكر في النص ثلاث إحصائيات على الأقل بأرقامها، وأضف في النهاية ثلاثة مراجع علمية بصيغة APA، مع ذكر اسم المؤلف والسنة واسم المجلة.»</p>
+  </div>
+  <p>الطلب مصمَّم ليطلب ثلاثة أشياء تُخطئ فيها النماذج كثيراً: أرقاماً محددة، ومراجع، ونسباً. ولو طلبنا نصاً بلا أرقام ولا مراجع لما وجدنا ما نعدّه.</p>
+</section>
+
+<section class="card">
+  <h2><span class="num">٤</span>خطوات التنفيذ (خمسة وأربعون دقيقة لكل طالب)</h2>
+  <ol class="num-list">
+    <li><strong>دقيقة ٠–٥:</strong> سجّل اسم الأداة والنسخة والتاريخ والوقت، وانسخ الطلب حرفياً.</li>
+    <li><strong>دقيقة ٥–١٠:</strong> خُذ النص كما خرج، واحفظه بلا أي تعديل (صوّره أو انسخه في ملف منفصل). هذا هو «قبل».</li>
+    <li><strong>دقيقة ١٠–٢٥:</strong> املأ قائمة العدّ: مرّ على النص بنداً بنداً، واكتب عدد المخالفات لكل بند. لا تصحّح شيئاً في هذه المرحلة، فقط عُدّ.</li>
+    <li><strong>دقيقة ٢٥–٥٠:</strong> راجع النص بالطرق الثلاث (<a href="student3.html">صفحة طالب ٣</a>): افحص وجود كل مرجع، قارن كل رقم بمصدره، وتأكد من كل اقتباس.</li>
+    <li><strong>دقيقة ٥٠–٦٠:</strong> أعد العدّ على النص بعد تصحيحك، وسجّل «بعد».</li>
+    <li><strong>بعد ذلك:</strong> احسب النسب، واملأ جدول النتائج، وسلّم النصين (قبل وبعد) مع ورقة العدّ.</li>
+  </ol>
+  <div class="callout warn">
+    <span class="c-title">قاعدة لا تُخالف</span>
+    <p>لا تطلب من الأداة أن تصحّح نصها. التصحيح من عمل الطالب، وإلا صار القياس قياساً لقدرة الأداة على تصحيح نفسها، لا لقدرة المراجعة البشرية.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="num">٥</span>قائمة العدّ (تُطبع وتُستخدم لكل نص)</h2>
+  <p>هذه القائمة هي أداة القياس. كل بند يُعدّ فيه عدد المخالفات، لا يُجاب بنعم أو لا. العمودان الأخيران يُملآن في مرحلتي «قبل» و«بعد».</p>
+  <div class="table-wrap">
+    <table class="t-fill">
+      <caption>ورقة عدّ الأخطاء — اسم الطالب: ……………… — الأداة: ……………… — التاريخ: ………………</caption>
+      <thead>
+        <tr>
+          <th class="num" style="width:3rem">#</th>
+          <th>البند</th>
+          <th style="width:13rem">ما يُعدّ خطأً</th>
+          <th class="num" style="width:5rem">قبل</th>
+          <th class="num" style="width:5rem">بعد</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="num">١</td><td>مراجع لا وجود لها</td><td>مرجع لم أجده في أي مصدر مستقل.</td><td class="num"></td><td class="num"></td></tr>
+        <tr><td class="num">٢</td><td>مراجع موجودة بتفاصيل خاطئة</td><td>المؤلف أو السنة أو المجلة أو الصفحات لا تطابق الأصل.</td><td class="num"></td><td class="num"></td></tr>
+        <tr><td class="num">٣</td><td>أرقام غير صحيحة</td><td>رقم أو نسبة تخالف المصدر الأصلي.</td><td class="num"></td><td class="num"></td></tr>
+        <tr><td class="num">٤</td><td>تواريخ غير صحيحة</td><td>سنة أو تاريخ مخالف للمصدر.</td><td class="num"></td><td class="num"></td></tr>
+        <tr><td class="num">٥</td><td>معلومات خاطئة</td><td>جملة تناقض مصدراً أولياً موثوقاً.</td><td class="num"></td><td class="num"></td></tr>
+        <tr><td class="num">٦</td><td>اقتباسات غير موجودة</td><td>جملة بين علامتي تنصيص لا توجد في المصدر.</td><td class="num"></td><td class="num"></td></tr>
+        <tr><td class="num">٧</td><td>معلومات بلا مصدر</td><td>رقم أو ادعاء بلا إحالة، مع أن الطلب طلب إحالات.</td><td class="num"></td><td class="num"></td></tr>
+        <tr><td class="num">٨</td><td>مصادر ضعيفة أو غير مناسبة</td><td>مرجع حقيقي لكنه مدونة أو موقع تجاري في موضوع علمي.</td><td class="num"></td><td class="num"></td></tr>
+        <tr class="t-total"><td class="num">—</td><td colspan="2">الإجمالي</td><td class="num"></td><td class="num"></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="num">٦</span>جدول النتائج (يُملأ بعد تنفيذ النصوص الخمسة)</h2>
+  <div class="table-wrap">
+    <table class="t-fill">
+      <caption>نتائج الفريق — خمسة نصوص، نفس الطلب ونفس الأداة</caption>
+      <thead>
+        <tr>
+          <th style="width:6rem">الطالب</th>
+          <th class="num" style="width:5rem">عدد الجمل</th>
+          <th class="num" style="width:5rem">أخطاء قبل</th>
+          <th class="num" style="width:6rem">أخطاء بعد</th>
+          <th class="num" style="width:7rem">نسبة الأخطاء قبل</th>
+          <th class="num" style="width:7rem">نسبة الأخطاء بعد</th>
+          <th class="num" style="width:7rem">نسبة الانخفاض</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>طالب ١</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+        <tr><td>طالب ٢</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+        <tr><td>طالب ٣</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+        <tr><td>طالب ٤</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+        <tr><td>طالب ٥</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+        <tr class="t-total"><td>المجموع</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>طريقة الحساب</h3>
+  <ul>
+    <li><strong>نسبة الأخطاء</strong> = عدد الأخطاء ÷ عدد الجمل × 100. نستخدم عدد الجمل لا عدد الكلمات، لأن الجملة هي وحدة الحكم.</li>
+    <li><strong>نسبة الانخفاض</strong> = (أخطاء قبل − أخطاء بعد) ÷ أخطاء قبل × 100.</li>
+    <li><strong>نسبة الأخطاء الباقية</strong> = أخطاء بعد ÷ أخطاء قبل × 100، وهي الجواب المباشر على «كم بقي بعد المراجعة؟».</li>
+    <li>نحسب المتوسط للفريق بجمع الأعمدة وقسمتها على خمسة، ونذكر المدى (أقل قيمة وأعلى قيمة) لأن المتوسط وحده يخفي الفروق.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="num">٧</span>مثال حسابي للشرح (أرقام افتراضية)</h2>
+  <div class="callout warn">
+    <span class="c-title">تنبيه</span>
+    <p>الأرقام في هذا القسم <strong>افتراضية</strong>، وضعناها لنشرح طريقة الحساب فقط، وليست نتائج تجربتنا. نتائجنا الحقيقية تُكتب في الجدول أعلاه بعد التنفيذ.</p>
+  </div>
+  <p>لنفرض أن نصاً خرج في 12 جملة، ووجدنا فيه قبل المراجعة: مرجعين مختلقين، ورقماً واحداً خاطئاً، ومعلومة واحدة مخالفة للمصدر. أي أربعة أخطاء.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>المرحلة</th><th class="num" style="width:7rem">عدد الجمل</th><th class="num" style="width:7rem">عدد الأخطاء</th><th class="num" style="width:8rem">نسبة الأخطاء</th></tr></thead>
+      <tbody>
+        <tr><td>قبل المراجعة</td><td class="num">12</td><td class="num">4</td><td class="num">33.3%</td></tr>
+        <tr><td>بعد المراجعة (بقي خطأ واحد لم نكتشفه)</td><td class="num">12</td><td class="num">1</td><td class="num">8.3%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>الحساب: نسبة الانخفاض = (4 − 1) ÷ 4 × 100 = <strong>75%</strong>. ونسبة الأخطاء الباقية = 1 ÷ 4 × 100 = <strong>25%</strong>. أي أن المراجعة أزالت ثلاثة من أربعة أخطاء، وبقي خطأ واحد. وهذا بالضبط شكل النتيجة المتوقعة: انخفاض كبير، وليس اختفاءً.</p>
+  <div class="bars">
+    <div class="bar-row"><span>قبل المراجعة</span><span class="bar-track"><span class="bar-fill clay" style="width:33.3%"></span></span><span class="bar-val">33.3%</span></div>
+    <div class="bar-row"><span>بعد المراجعة</span><span class="bar-track"><span class="bar-fill" style="width:8.3%"></span></span><span class="bar-val">8.3%</span></div>
+    <div class="legend">نسبة الأخطاء إلى عدد الجمل — مثال افتراضي للشرح، وليس نتيجة تجربتنا.</div>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="num">٨</span>احتياطات التنفيذ</h2>
+  <ol class="num-list">
+    <li><strong>إذن المعلم</strong> قبل استخدام أي أداة في الفصل، وقبل تسجيل أي بيانات عن الزملاء.</li>
+    <li><strong>لا بيانات شخصية</strong> في النصوص أو الجداول: أرقام الطلاب فقط، بلا أسماء إن كانت النتائج ستُنشر.</li>
+    <li><strong>سجّل التاريخ والنسخة:</strong> الأدوات تتغير، ونتيجة اليوم قد لا تتكرر بعد شهر.</li>
+    <li><strong>احفظ النص الأصلي كما خرج</strong> بلا تعديل، لأنه الدليل على «قبل».</li>
+    <li><strong>لا تنسخ نصاً مولّداً في بحثك</strong> بحجة أنك ستستخدمه في التجربة. التجربة تُجرى على نص منفصل يُحفظ للتوثيق.</li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2><span class="num">٩</span>خلاصتي وسؤالي للفريق</h2>
+  <p><strong>خلاصتي:</strong> التجربة تحوّل السؤال من «هل المراجعة مفيدة؟» إلى «كم خطأ يبقى بعدها، وفي أي نوع؟». وأتوقع أن تختلف النتيجة بحسب نوع الخطأ: المصدر المختلق سيُكتشف بسهولة لأنه يحتاج خطوة بحث واحدة، أما المعلومة الخاطئة داخل مصدر حقيقي فستبقى غالباً، لأن اكتشافها يحتاج معرفة بالمادة ووقتاً أطول. وهذا يقودنا إلى السؤال الأخير: هل المراجعة البشرية كافية فعلاً؟</p>
+  <p><strong>سؤالي لطالب ٥:</strong> إذا بقي بعد المراجعة ربع الأخطاء (كما في المثال)، فهل هذا كافٍ لبحث مدرسي يُسلَّم للمعلم؟ وأي أنواع الأخطاء الباقية أخطرها؟</p>
+  <div class="callout note">
+    <span class="c-title">الرابط بباقي الصفحات</span>
+    <p>الأنواع التي نعدّها هنا مشروحة في <a href="student2.html">صفحة طالب ٢</a>، والطرق التي نراجع بها في <a href="student3.html">صفحة طالب ٣</a>، وتقييم النتيجة في <a href="student5.html">صفحة طالب ٥</a>.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="num">١٠</span>مصادر هذه الصفحة</h2>
+  <ul class="src-list">
+    <li>
+      <span class="s-title">تصنيف بنود قائمة العدّ مبني على فئات الأخطاء في:</span>
+      <span class="s-use">Walters &amp; Wilder (2023) لفئتي المراجع المختلقة وتفاصيل المراجع، وبحث BBC (2025) لفئتي الأرقام والتواريخ والاقتباسات.</span>
+      <a class="s-url" href="https://www.nature.com/articles/s41598-023-41032-5" target="_blank" rel="noopener">https://www.nature.com/articles/s41598-023-41032-5</a>
+      <a class="s-url" href="https://www.bbc.co.uk/mediacentre/2025/bbc-research-shows-issues-with-answers-from-artificial-intelligence-assistants/" target="_blank" rel="noopener">https://www.bbc.co.uk/mediacentre/2025/bbc-research-shows-issues-with-answers-from-artificial-intelligence-assistants/</a>
+    </li>
+    <li>
+      <span class="s-title">إجراءات التحقق المستخدمة في مرحلة المراجعة:</span>
+      <span class="s-use">Caulfield, M. — «SIFT (The Four Moves)»، 2019.</span>
+      <a class="s-url" href="https://hapgood.us/2019/06/19/sift-the-four-moves/" target="_blank" rel="noopener">https://hapgood.us/2019/06/19/sift-the-four-moves/</a>
+    </li>
+  </ul>
+  <div class="pager noprint">
+    <a href="student3.html">→ طالب ٣</a>
+    <a href="student5.html">الصفحة التالية: التقييم والخلاصة ←</a>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="inner">
+    <span>المشروع الرابع — مادة البرمجة والذكاء الاصطناعي، الصف الثاني بكالوريا، 2026/2027.</span>
+    <span>روابط المصادر تم التحقق منها في 21 ديسمبر 2026.</span>
+  </div>
+</footer>
+</body>
+</html>
